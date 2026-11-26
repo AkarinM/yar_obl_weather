@@ -21,6 +21,6 @@ def get_weather():
 
 if __name__ == '__main__':
     app.config['DEBUG'] = True
-    app.config['WTF_CSRF_ENABLED'] = True
+    app.config['WTF_CSRF_ENABLED'] = False
 
     app.run()

@@ -1,5 +1,5 @@
 import requests
-from init_conf import get_config
+from service.init_conf import get_config
 
 
 def get_current_weather(location: str) -> dict:
