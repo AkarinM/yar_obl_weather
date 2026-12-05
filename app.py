@@ -1,6 +1,6 @@
 from flask import Flask
 from forms import LocationForm
-from service.service import get_current_weather
+from service import get_current_weather
 
 app = Flask(__name__)
 
